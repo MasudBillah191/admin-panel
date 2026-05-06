@@ -1,0 +1,82 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Mouse",
+      "category": "Accessories",
+      "price": 1250,
+      "stock": 42,
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "Mechanical Keyboard",
+      "category": "Accessories",
+      "price": 4200,
+      "stock": 18,
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "name": "USB-C Hub",
+      "category": "Electronics",
+      "price": 2850,
+      "stock": 9,
+      "status": "Low Stock"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Electronics",
+      "description": "Devices, gadgets, and everyday tech",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "Accessories",
+      "description": "Computer and mobile accessories",
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "name": "Home Office",
+      "description": "Workstation products for office setups",
+      "status": "Inactive"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1001,
+      "customer": "Nadia Rahman",
+      "product": "Wireless Mouse",
+      "quantity": 2,
+      "total": 2500,
+      "status": "Processing"
+    },
+    {
+      "id": 1002,
+      "customer": "Tanvir Ahmed",
+      "product": "USB-C Hub",
+      "quantity": 1,
+      "total": 2850,
+      "status": "Delivered"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "role": "Administrator",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "Sales Manager",
+      "email": "sales@example.com",
+      "role": "Manager",
+      "status": "Active"
+    }
+  ]
+}
